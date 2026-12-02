@@ -1,5 +1,3 @@
-from itertools import chain, pairwise
-
 from funclib import *
 
 p = (s := input()), sorted(s, key="rvbgyo".index)
