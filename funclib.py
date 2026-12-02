@@ -18,6 +18,7 @@ __all__ = [
 
 fst = itemgetter(0)
 snd = itemgetter(1)
+inc = lambda x: x+1
 
 def inputs() -> list[str]:
     return stdin.read().splitlines()
