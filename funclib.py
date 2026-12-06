@@ -1,6 +1,6 @@
 from collections import Counter, deque
 from functools import cache, partial, reduce
-from itertools import chain, pairwise
+from itertools import chain, pairwise, permutations, product
 from math import prod
 from operator import add, itemgetter, mul, sub
 from sys import stdin
@@ -22,7 +22,9 @@ __all__ = [
     "mul",
     "pairwise",
     "partial",
+    "permutations",
     "prod",
+    "product",
     "reduce",
     "snd",
     "sub"
