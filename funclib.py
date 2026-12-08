@@ -5,6 +5,8 @@ from math import prod
 from operator import add, itemgetter, mul, sub
 from sys import stdin
 
+import numpy as np
+
 __all__ = [
     "Counter",
     "add",
@@ -20,6 +22,7 @@ __all__ = [
     "inputs",
     "itemgetter",
     "mul",
+    "np",
     "pairwise",
     "partial",
     "permutations",

@@ -17,7 +17,10 @@
       in {
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
-            python314
+            (python314.withPackages
+              (pypkg: [
+                pypkg.numpy
+              ]))
             ruff
             ty
           ];
